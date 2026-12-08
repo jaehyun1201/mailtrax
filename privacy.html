@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mailtrax — Privacy Policy · 개인정보처리방침</title>
+<style>
+  :root { color-scheme: light; --text: #1d1d1f; --muted: #5f5f66; --line: #e4e4e8; --accent: #0a64d8; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.65 "Segoe UI", "Malgun Gothic", system-ui, sans-serif; color: var(--text); background: #fff; }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 24px 72px; }
+  h1 { font-size: 30px; margin: 0 0 4px; }
+  .meta { color: var(--muted); margin: 0 0 28px; }
+  h2 { font-size: 19px; margin: 30px 0 6px; }
+  ul { padding-left: 20px; margin: 8px 0; }
+  li { margin: 4px 0; }
+  code { font-size: 14px; background: #f4f4f6; padding: 1px 5px; border-radius: 4px; }
+  .lang { border-top: 1px solid var(--line); margin-top: 44px; padding-top: 8px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <p><a href="./">← Mailtrax</a></p>
+
+  <section lang="en">
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective December 8, 2026</p>
+
+    <p>Mailtrax ("the app") is a Windows desktop email client that connects to the user's own Google account. This policy explains what data the app accesses and how it is handled.</p>
+
+    <h2>Data the app accesses</h2>
+    <ul>
+      <li><b>Gmail</b> (<code>gmail.modify</code>): messages, labels, drafts and send-as settings, to display, organize and send the user's email.</li>
+      <li><b>Google Calendar</b> (<code>calendar.readonly</code>, <code>calendar.events</code>): calendars and events, to show the agenda, create events and respond to invitations.</li>
+      <li><b>Google Drive</b> (<code>drive.file</code>): only files that the app itself uploads, to send attachments larger than 25 MB as links and to share them with the message recipients. The app cannot see any other Drive files.</li>
+    </ul>
+
+    <h2>How the data is used and stored</h2>
+    <ul>
+      <li>All processing happens on the user's own PC. The app communicates directly with Google's APIs; there is no Mailtrax server, and no data is sent to the developer or any third party.</li>
+      <li>The Google sign-in refresh token is stored in Windows Credential Manager. Access tokens are kept only in memory.</li>
+      <li>Settings and the address-book cache (names, email addresses and usage counts) are stored on the PC encrypted with AES-256-GCM.</li>
+      <li>To show the mailbox faster, the app can keep an encrypted cache of message list summaries (subject, sender, date and a short preview) on the PC. Message bodies and attachments are not stored. The cache can be turned off or deleted in the app's settings and is deleted on sign-out.</li>
+      <li>The app does not use the data for advertising, does not sell it, and does not use it to train AI or machine-learning models.</li>
+    </ul>
+
+    <h2>Google API Services User Data Policy</h2>
+    <p>Mailtrax's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+    <h2>Deleting data and revoking access</h2>
+    <ul>
+      <li>Signing out in the app asks Google to revoke the token and removes it from the PC.</li>
+      <li>Access can also be removed at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+      <li>Uninstalling the app and deleting its folder under <code>%APPDATA%</code> and <code>%LOCALAPPDATA%</code> (<code>com.jkim.mail</code>) removes all locally stored data.</li>
+    </ul>
+
+    <h2>Contact</h2>
+    <p>Jaehyun Kim · <a href="mailto:jaehyun1201@gmail.com">jaehyun1201@gmail.com</a></p>
+  </section>
+
+  <section lang="ko" class="lang">
+    <h1>개인정보처리방침</h1>
+    <p class="meta">시행일 2026년 12월 8일</p>
+
+    <p>Mailtrax(이하 "앱")는 사용자 본인의 Google 계정에 연결해 쓰는 Windows용 메일 프로그램입니다. 이 방침은 앱이 어떤 정보에 접근하고 어떻게 다루는지 설명합니다.</p>
+
+    <h2>앱이 접근하는 정보</h2>
+    <ul>
+      <li><b>Gmail</b> (<code>gmail.modify</code>): 메일, 라벨, 임시보관함, 보내는 사람 설정 — 메일을 보여 주고 정리하고 보내기 위해</li>
+      <li><b>Google Calendar</b> (<code>calendar.readonly</code>, <code>calendar.events</code>): 캘린더와 일정 — 일정 표시, 일정 만들기, 초대 응답을 위해</li>
+      <li><b>Google Drive</b> (<code>drive.file</code>): 앱이 직접 올린 파일만 — 25MB를 넘는 첨부파일을 링크로 보내고 받는 사람에게 공유하기 위해. 그 밖의 Drive 파일은 볼 수 없습니다.</li>
+    </ul>
+
+    <h2>정보의 사용과 보관</h2>
+    <ul>
+      <li>모든 처리는 사용자 PC에서 이루어집니다. 앱은 Google API와 직접 통신하며, Mailtrax 서버는 없고 개발자나 제3자에게 정보를 보내지 않습니다.</li>
+      <li>Google 로그인 갱신 토큰은 Windows 자격 증명 관리자에 저장하고, 접근 토큰은 메모리에만 둡니다.</li>
+      <li>설정과 주소록(이름, 메일 주소, 사용 횟수)은 PC에 AES-256-GCM으로 암호화해 저장합니다.</li>
+      <li>메일함을 빨리 보여 주기 위해 메일 목록 요약(제목, 보낸 사람, 날짜, 짧은 미리보기)을 PC에 암호화해 캐시할 수 있습니다. 메일 본문과 첨부파일은 저장하지 않습니다. 캐시는 앱 설정에서 끄거나 지울 수 있고, 로그아웃하면 삭제됩니다.</li>
+      <li>정보를 광고에 쓰거나 판매하지 않으며, AI·머신러닝 모델 학습에 쓰지 않습니다.</li>
+    </ul>
+
+    <h2>Google API 서비스 사용자 데이터 정책</h2>
+    <p>Mailtrax가 Google API로 받은 정보를 사용하고 전송하는 방식은 제한적 사용(Limited Use) 요구 사항을 포함한 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>을 따릅니다.</p>
+
+    <h2>정보 삭제와 접근 해제</h2>
+    <ul>
+      <li>앱에서 로그아웃하면 Google에 토큰 폐기를 요청하고 PC에서도 삭제합니다.</li>
+      <li><a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>에서 언제든 앱의 접근 권한을 해제할 수 있습니다.</li>
+      <li>앱을 제거하고 <code>%APPDATA%</code>·<code>%LOCALAPPDATA%</code> 아래 <code>com.jkim.mail</code> 폴더를 지우면 PC에 저장된 정보가 모두 삭제됩니다.</li>
+    </ul>
+
+    <h2>문의</h2>
+    <p>Jaehyun Kim · <a href="mailto:jaehyun1201@gmail.com">jaehyun1201@gmail.com</a></p>
+  </section>
+</main>
+</body>
+</html>
